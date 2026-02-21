@@ -44,5 +44,5 @@ gcc calculadora.c -o calculadora
 
 ## Tecnologias
 
-- **Linguagem:** C (C99)
+- **Linguagem:** C 
 - **Compilador:** GCC (MinGW no Windows)
