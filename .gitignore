@@ -1,0 +1,25 @@
+# Executáveis compilados
+*.exe
+*.out
+*.o
+
+# Pastas de build/output
+output/
+
+# Configurações do VS Code
+.vscode/
+
+# Pastas e arquivos não relacionados
+Alura/
+Testes/
+Ordenação/
+Arquivo1.txt
+Arquivo1_Vocabulo.txt
+Arquivo2.txt
+Arquivo2_Vocabulo.txt
+programa.py
+
+# Arquivos de sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
